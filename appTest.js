@@ -85,6 +85,7 @@ const displayPackContent = (pack) => {
 
   packList.innerHTML = "";
   pack.forEach((packItem) => {
+    if (packItem.hidden) return;
     if (packItem.frame) {
       packList.innerHTML += `
         <div class="pack">
