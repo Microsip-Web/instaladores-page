@@ -103,7 +103,6 @@ export const Pack2026 = [
     packImg:
       "https://uploads-ssl.webflow.com/62ebdd458759bdb749120f22/62fd1574a682a39ee3c7a2ff_Isotipo.png",
     packTitle: "Enlace Microsip",
-    hidden: true,
     frame:
       "https://microsip.b-cdn.net/DescargasSoporte/EM/2026-index-bunny.html",
   },
