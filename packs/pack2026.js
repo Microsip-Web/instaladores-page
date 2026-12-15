@@ -101,6 +101,15 @@ export const Pack2026 = [
   {
     packYear: "2026",
     packImg:
+      "https://uploads-ssl.webflow.com/62ebdd458759bdb749120f22/62fd1574a682a39ee3c7a2ff_Isotipo.png",
+    packTitle: "Enlace Microsip",
+    frame:
+      "https://microsip.b-cdn.net/DescargasSoporte/EM/2026-index-bunny.html",
+  },
+
+  {
+    packYear: "2026",
+    packImg:
       "https://uploads-ssl.webflow.com/62ebdd458759bdb749120f22/62fd161df183d85cd5970ef5_backup_white_24dp%201.png",
     packTitle: "Respaldos Automáticos",
     frame:
